@@ -1,0 +1,10 @@
+# Developer Components Directory
+
+This directory contains all developer-focused components for the RIVO9 platform:
+
+- DevelopersPage.tsx - Main developers landing page
+- DeveloperApiDocsPage.tsx - API documentation page
+- MCPProtocolDocsPage.tsx - MCP Protocol documentation
+- PlatformPartnerIntegrationsPage.tsx - Platform integrations page
+
+Organized for better maintainability and development workflow.

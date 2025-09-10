@@ -1,0 +1,9 @@
+# Blog Components Directory
+
+This directory contains all blog-related components for the RIVO9 platform:
+
+- BlogPage.tsx - Main blog listing page
+- BlogDetailPage.tsx - Individual blog post page
+- AuthorPage.tsx - Author profile and posts page
+
+Organized for better maintainability and development workflow.
